@@ -21,7 +21,7 @@ app.get("/status", getStatus);
 
 app.use("/", (req: Request, res: Response) => {
   try {
-    return res.status(200).json("Hello World!");
+    return res.status(200).json("Hello World and Goodbye World!");
   } catch (error) {
     return res.status(500).json({
       message: "Internal sever error",
